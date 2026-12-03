@@ -38,6 +38,7 @@ permalink: /service/
     - 2027@Research Track
     - 2025@Demonstrations
 - International Conference on Automated Software Engineering (ASE)[CoreランクA+]
+    - 2027@Research Track
     - 2026@Research Track
     - 2025@NIER Track
     - 2024@NIER Track
